@@ -39,6 +39,9 @@ with st.sidebar:
 	if st.button('Go to Patient'):
 		st.session_state['page'] = 'Patient'
 		st.experimental_rerun()
+	if st.button('Go TO ECRI'):
+		st.session_state['page'] = 'ECRI'
+		st.experimental_rerun()
 
 # keep session page in sync with radio
 st.session_state['page'] = nav
@@ -162,5 +165,14 @@ elif st.session_state['page'] == 'Patient':
 		if st.button('Clear weather reports'):
 			st.session_state['weather_reports'].clear()
 			st.success('Cleared weather reports')
+elif st.session_state['page'] == 'ECRI':
+	  # Get the path to your Streamlit app file
+    streamlit_app_path = os.path.join(os.path.dirname(__file__), "app.py")
 
+    # Construct the command to run the Streamlit app
+    # Using sys.executable ensures the correct Python interpreter is used
+    command = [sys.executable, "-m", "streamlit", "run", streamlit_app_path]
 
+    # Execute the command
+    print(f"Launching Streamlit app with command: {' '.join(command)}")
+    subprocess.run(command)
