@@ -1,0 +1,11 @@
+id,environmental_variable,risk_score
+1,Air Quality Index,0.7
+2,Water Quality Index,0.5
+3,Soil Contamination Level,0.6
+4,Noise Pollution Level,0.4
+5,Green Space Availability,0.8
+6,Traffic Density,0.3
+7,Climate Resilience Score,0.9
+8,Public Health Access,0.6
+9,Emergency Preparedness,0.5
+10,Community Engagement Level,0.7
